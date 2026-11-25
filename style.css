@@ -1,12 +1,16 @@
 :root {
-    --cream: #fbf9db;
-    --matcha: #949346;
-    --pale-sage: #c9d2a3;
+    --warm-ivory: #f5f2e9;
+    --air-force-blue: #628395;
+    --dusty-taupe: #96897b;
+    --soft-warm-taupe: #d8d0c3;
+    --vanilla-custard: #dfd5a5;
+    --sunlit-clay: #dbad6a;
+    --light-bronze: #cf995f;
 }
 
 body {
-    background: var(--cream);
-    border-left: 200px solid var(--matcha);
+    background: var(--soft-warm-taupe);
+    border-left: 200px solid var(--air-force-blue);
     margin: 0;
 }
 
