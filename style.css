@@ -9,7 +9,7 @@
 }
 
 body {
-    background: var(--soft-warm-taupe);
+    background: var(--warm-ivory);
     border-left: 200px solid var(--air-force-blue);
     margin: 0;
 }
@@ -22,6 +22,18 @@ header {
 
 main {
     margin: 0 2rem;
+}
+#hello {
+    background: var(--vanilla-custard);
+    border: 2px solid var(--dusty-taupe);
+    color: var(--light-bronze);
+    padding: 1rem;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+}
+#currentDate {
+    font-weight: bold;
+    color: var(--air-force-blue);
 }
 
 #logo {
