@@ -13,7 +13,7 @@ const month = months[now.getMonth()]; // Gets the current month name (https://ja
 const day = now.getDate(); // Gets the current day of the month (https://javascript.info/date)
 const year = now.getFullYear(); // Gets the current year (https://javascript.info/date)
 
-document.getElementById('currentDate').textContent = weekday + ', ' + month + ' ' + day + ', ' + year; // Displays the current date in the format "Weekday, Month Day, Year" (https://javascript.info/dom-nodes)
+document.getElementById('currentDate').textContent = weekday + ', ' + month + ' ' + day + ', ' + year; // Displays the current date in the format "Weekday, Month Day, Year" (https://javascript.info/searching-elements-dom and https://javascript.info/dom-nodes)
 
 
 
