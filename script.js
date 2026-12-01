@@ -14,3 +14,21 @@ const day = now.getDate(); // Gets the current day of the month (https://javascr
 const year = now.getFullYear(); // Gets the current year (https://javascript.info/date)
 
 document.getElementById('currentDate').textContent = weekday + ', ' + month + ' ' + day + ', ' + year; // Displays the current date in the format "Weekday, Month Day, Year" (https://javascript.info/dom-nodes)
+
+
+
+// Custom greeting based on the time of day
+
+const hours = now.getHours();
+
+let greeting = 'Hello, Student!'; // Default greeting
+
+if (hours < 12) {
+    greeting = 'Good Morning, Student!☀️';
+} else if (hours < 18) {
+    greeting = 'Good Afternoon, Student!🌤️';
+} else {
+    greeting = 'Good Evening, Student!🌙';
+} // Sets greeting based on the time of day (https://javascript.info/ifelse)
+
+document.getElementById('greeting').textContent = greeting; // Updates the greeting in the "hello" section based on the time of day
