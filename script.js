@@ -32,3 +32,28 @@ if (hours < 12) {
 } // Sets greeting based on the time of day (https://javascript.info/ifelse)
 
 document.getElementById('greeting').textContent = greeting; // Updates the greeting in the "hello" section based on the time of day
+
+// Display a random success tip from the array
+
+const tips = [
+    "Stay organized with a daily planner.",
+    "Take regular breaks to boost productivity.",
+    "Engage in campus activities to enhance your social life.",
+    "Utilize online resources for academic support.",
+    "Maintain a healthy lifestyle with proper nutrition and exercise.",
+    "Connect with peers and mentors for guidance and support.",
+    "Set achievable goals and track your progress regularly.",
+    "Practice mindfulness and stress management techniques.",
+    "Explore internships and volunteer opportunities to gain experience.",
+    "Stay informed about campus events and announcements.",
+    "Seek help when needed and don't hesitate to ask questions.",
+    "Balance your academic and social life for overall well-being.",
+    "Take advantage of library resources and study spaces.",
+    "Participate in study groups to enhance learning and collaboration."
+    "Stay motivated by celebrating small achievements and milestones.",
+    "Keep a positive mindset and embrace challenges as learning opportunities.",
+    "Treat yourself to occasional rewards for your hard work and dedication.",
+    "Make sure you get enough sleep to maintain focus and energy throughout the day.",
+    "Stay connected with friends and family for emotional support and encouragement.",
+    "Explore new hobbies and interests to enrich your student experience.",
+]; // Array of success tips (https://javascript.info/array)
