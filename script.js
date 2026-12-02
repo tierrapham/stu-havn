@@ -49,7 +49,7 @@ const tips = [
     "Seek help when needed and don't hesitate to ask questions.",
     "Balance your academic and social life for overall well-being.",
     "Take advantage of library resources and study spaces.",
-    "Participate in study groups to enhance learning and collaboration."
+    "Participate in study groups to enhance learning and collaboration.",
     "Stay motivated by celebrating small achievements and milestones.",
     "Keep a positive mindset and embrace challenges as learning opportunities.",
     "Treat yourself to occasional rewards for your hard work and dedication.",
